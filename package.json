@@ -45,6 +45,7 @@
   "packageManager": "pnpm@11.4.0",
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepare": "tsc -p tsconfig.build.json",
     "lint": "eslint . && tsc --noEmit",
     "test": "jest",
     "test:cov": "jest --coverage",
