@@ -46,7 +46,7 @@ pnpm add ioredis
 pnpm add pg
 ```
 
-Install from GitHub: the npm package named `nestjs-idempotency` is an unrelated project by another author. pnpm 11 does not run a git dependency's `prepare` build until you allow it, so add this to your `pnpm-workspace.yaml` and run `pnpm install`:
+Install from GitHub: the npm package named `nestjs-idempotency` is an unrelated project by another author. With npm, `npm install github:ahmad-punch/nestjs-idempotency` works as is. pnpm 11 refuses to build a git dependency until you allow it, so add this to your `pnpm-workspace.yaml` first:
 
 ```yaml
 allowBuilds:
