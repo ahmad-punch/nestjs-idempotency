@@ -39,11 +39,18 @@ Networks drop responses. A client that retries a `POST /payments` after a timeou
 ## Install
 
 ```bash
-pnpm add nestjs-idempotency
+pnpm add github:ahmad-punch/nestjs-idempotency
 # for the Redis store
 pnpm add ioredis
 # or for the Postgres store
 pnpm add pg
+```
+
+Install from GitHub: the npm package named `nestjs-idempotency` is an unrelated project by another author. pnpm 11 does not run a git dependency's `prepare` build until you allow it, so add this to your `pnpm-workspace.yaml` and run `pnpm install`:
+
+```yaml
+allowBuilds:
+  nestjs-idempotency: true
 ```
 
 Peer dependencies: `@nestjs/common` and `@nestjs/core` 11, `rxjs` 7, `reflect-metadata`. Works on Express and Fastify.
