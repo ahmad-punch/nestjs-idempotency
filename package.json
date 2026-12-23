@@ -75,21 +75,21 @@
     "@nestjs/platform-express": "^11.2.7",
     "@nestjs/platform-fastify": "^11.2.7",
     "@nestjs/testing": "^11.2.7",
-    "@types/ioredis-mock": "^8.2.8",
+    "@types/ioredis-mock": "^8.2.9",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "@types/supertest": "^7.2.1",
-    "eslint": "^10.13.0",
+    "eslint": "^10.17.0",
     "ioredis": "^5.11.1",
     "ioredis-mock": "^8.13.1",
     "jest": "^30.5.2",
     "pg": "^8.23.1",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
-    "supertest": "^7.3.1",
+    "supertest": "^7.3.2",
     "ts-jest": "^29.4.15",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.72.0"
+    "typescript-eslint": "^8.77.0"
   }
 }
